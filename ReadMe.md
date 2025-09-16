@@ -38,7 +38,7 @@ A web application that allows users to test their typing speed and accuracy, tra
 1. **Clone or download this repository:**
 
 ```Bash
-git clone git@github.com:TuringCollegeSubmissions/jsteik-WD2.2.2.5.git
+git clone git@github.com:reganas/Typing-Speed-Test-App.git
 ```
 
 2. **Ensure the following files are present:**
