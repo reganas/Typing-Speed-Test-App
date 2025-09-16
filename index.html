@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Typing Speed Test App</title>
+    <link rel="stylesheet" href="./css/styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Typing Speed Test</h1>
+        <div id="test-text" class="test-text">
+            <!-- The text will be displayed here -->
+            <span>Loading...</span>
+        </div>
+        <input 
+        type="text" 
+        id="user-input" 
+        class="user-input" 
+        placeholder="Start typing here..." 
+        autocomplete="off" 
+        disabled
+        >
+        <div class="controls-info">
+            Press <span>Reset</span> or <kbd>Esc</kbd> for new text | 
+            <span>Restart</span> or <kbd>Enter</kbd> to repeat the same text
+        </div>
+        <div class="info-bar">
+            <span id="timer">Time left (seconds): 60</span>
+            <button id="reset-btn">Reset</button>
+            <button id="restart-btn">Restart</button>
+        </div>
+        <div id="results" class="results">
+            <span>WPM (words/minute): <span id="wpm">0</span></span>
+            <span>Accuracy: <span id="accuracy">0</span>%</span>
+            <span id="improvement-msg" class="improvement-msg"></span>
+        </div>
+        <div class="metrics-history">
+            <h2>Previous Results</h2>
+            <table id="metrics-table">
+                <thead>
+                    <tr>
+                        <th>#</th>
+                        <th>WPM</th>
+                        <th>Accuracy (%)</th>
+                        <th>Timestamp</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <!-- Results will be inserted here -->
+                </tbody>
+            </table>
+        </div>
+    </div>
+    <script type="module" src="./js/app.js"></script>
+</body>
+</html>
